@@ -22,3 +22,6 @@
 ![image](https://image.ibb.co/hjZt0A/fig2.png)
 ### II. Hair Style Classification
 \- Classification is performed on __a square moving window__ which extracts __non-overlapping square patches__ of size 35 × 35 from the segmented hair region and __classify them into one hairstyle class__. The overall hairstyle class is eventually obtained by employing __a majority voting scheme on patch classification results__.
+
+## 3. Experimental results
+![image](https://image.ibb.co/kL1Fxq/performance.png)
