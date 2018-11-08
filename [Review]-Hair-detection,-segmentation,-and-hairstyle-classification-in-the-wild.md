@@ -1,4 +1,4 @@
-# [Review] [Hair detection, segmentation, and hairstyle classification in the wild](http://www.eecs.qmul.ac.uk/~urm30/Doc/Publication/2018/IVC2018.pdf)
+[Paper Link](http://www.eecs.qmul.ac.uk/~urm30/Doc/Publication/2018/IVC2018.pdf)
 
 ## ABSTRACT
 - In this paper, the author build __a hair probability map__ by classifying overlapping patches describe by features extracted from a CNN. Then, they segment at pixel level uncertain areas by using LTP(Linear Ternary Pattern) features and SVM.
