@@ -4,12 +4,19 @@
 
 ## 1. Introduction
 - Problems of hair segmentation
-> 1. __Wide number of variation__ in hairstyle, color and dye.
-> 2. __The scarcity of shared databases__ annotated for hair detection from unconstrained views.
+<br> \- 1) __Wide number of variation__ in hairstyle, color and dye.
+<br> \- 2) __The scarcity of shared databases__ annotated for hair detection from unconstrained views.
 
 - Paper aims
-> Performing a complete hair analysis (detection, segmentation, and hairstyle classification) form unconstrained view without a prior knowledge on body parts.
+<br> \- Performing a complete hair analysis (detection, segmentation, and hairstyle classification) form unconstrained view without a prior knowledge on body parts.
 
 ## 2. Proposed method
 ![image](https://preview.ibb.co/k0PqDV/figure.png)
+### I. Hair segmentation at pixel level
+\- a) feature extraction from high-probability-hair (in red) vs. non-hair regions (in grey)
+<br> \- b) representation of hair vs. non-hair models of the specific image
+<br> \- c) segmentation is performed as a patch classification step (central pixel classification) only on the uncertain region (in blue)
 
+![image](https://image.ibb.co/hjZt0A/fig2.png)
+### II. Hair Style Classification
+\- Classification is performed on __a square moving window__ which extracts __non-overlapping square patches__ of size 35 × 35 from the segmented hair region and __classify them into one hairstyle class__. The overall hairstyle class is eventually obtained by employing __a majority voting scheme on patch classification results__.
