@@ -1,1 +1,1 @@
-Welcome to the pytorch-hair-segmentation wiki!
+In this section, we upload t__he review of paper related to hair segmentation__.
