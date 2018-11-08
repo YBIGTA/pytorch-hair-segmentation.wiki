@@ -1,1 +1,1 @@
-In this section, we upload t__he review of paper related to hair segmentation__.
+In this section, we upload **the review of paper related to hair segmentation**.
