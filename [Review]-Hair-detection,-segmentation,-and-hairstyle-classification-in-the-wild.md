@@ -25,3 +25,7 @@
 
 ## 3. Experimental results
 ![image](https://image.ibb.co/kL1Fxq/performance.png)
+
+![image](https://preview.ibb.co/ixuFVA/result.png)
+\- Fourteen examples (two per hairstyle class) of the proposed method are shown. Displayed outputs for each example: original image (RGB), ground truth (overlay in blue),
+hair detection method (overlay in yellow), and final segmentation step (overlay in red).
