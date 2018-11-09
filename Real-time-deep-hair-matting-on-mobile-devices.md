@@ -6,7 +6,7 @@
 
 
 
-The contributions of this paper are two-fold:
+The contribution of this paper is two-fold:
 
 1. This paper chose to base its model on **MobileNets** architechture instead of VGG16, which was the mainstream architechture used in this branch of research. This allowed much faster inference time *and* much less use of memory. While VGG16 occupies approximately 500MB of RAM and takes about 100ms for a single forward pass even on a strong GPU, the proposed architechture takes only 15MB of memory and takes only 60 milliseconds to pass forward when optimized.
 2. The loss function used in this paper is based on the binary cross entropy loss between predicted and ground truth masks, but there is an additional term which promotes perceptually accurate matting.
