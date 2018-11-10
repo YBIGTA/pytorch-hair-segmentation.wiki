@@ -7,7 +7,6 @@ Segmentation : U-Net(with depthwise conv) + VGG structure => Background/Hair/Fac
 ### Dataset prepare
 cluster with slic -> make k-means (20) and extract hair color ( use celeb A ) 
 
-![image](https://user-images.githubusercontent.com/3917185/48294684-22e82a00-e4c9-11e8-8b61-d40692ac74f6.png)
 => Classify hair color with random forest ( feeding histogram )
 
 Labeled Faces in the Wild (LFW) dataset + Figaro 1K + celebA (use for hair color )
